@@ -10,34 +10,32 @@
 </div>
 
 Software Engineering student at **Polytechnique Montréal** — AI & Data Science concentration, expected Dec 2027<br>
-Quantum algorithms researcher at **Calcul Québec** · previously Cloud Consultant Intern at **AWS** Professional Services
+Previously quantum algorithms researcher at **Calcul Québec** and Cloud Consultant Intern at **AWS** Professional Services
 
 ## Featured Projects
 
-- **[Peaked Circuits](https://github.com/Ilyes-Jamoussi/peaked-circuits-pennylane)** — PennyLane reproduction of Aaronson & Zhang's verifiable-quantum-advantage construction (arXiv:2404.14493): brick-wall random circuits driven to peak on a single basis state by variational SU(4) layers — **δ = 0.2024 vs the paper's ~0.2** at 12 qubits, fully seeded, tests green in CI.
+- **[RL Environments with Known Optimal Q-Values](https://github.com/Ilyes-Jamoussi/rl-environments-known-optimal-q-values)** — Gymnasium environments built by inverting the Bellman optimality equation, used to show that Double DQN removes overestimation without lowering regret.
 
-- **[MiniGPT](https://github.com/Ilyes-Jamoussi/minigpt-llm)** — decoder-only GPT trained from scratch in PyTorch on TinyStories: 13.9M parameters, byte-level BPE tokenizer, **5.32 validation perplexity**. Token-streaming inference over FastAPI (SSE), Dockerized, CI with ruff + mypy + pytest. [Live demo](https://minigpt-llm.streamlit.app)
+- **[Predicting CRISPR Knockdown Effects](https://github.com/Ilyes-Jamoussi/predicting-crispr-knockdown-effects)** — stacked ensemble of neural networks and gradient-boosted trees: 0.66 Pearson correlation against a 0.44 baseline.
 
-- **[MailGuard AI](https://github.com/Ilyes-Jamoussi/mailguard-ai)** — encoder-only Transformer spam classifier built from scratch: padding-masked attention, custom 30K-token vocabulary, class-weighted loss on stratified splits. **97.0% accuracy, 0.95 spam F1** on SpamAssassin. [Live demo](https://mailguard-ai.streamlit.app)
+- **[Peaked Circuits](https://github.com/Ilyes-Jamoussi/peaked-circuits-pennylane)** — PennyLane reproduction of Aaronson & Zhang's peaked-circuit construction (arXiv:2404.14493): peak weight 0.2024 against the paper's 0.2 at 12 qubits.
 
-- **[Poly Arena](https://github.com/Ilyes-Jamoussi/cross-platform-multiplayer-game)** — cross-platform multiplayer tactics game (team of 6): Angular web, Flutter mobile & Electron desktop clients on one authoritative NestJS + Socket.IO server; 4 game modes, visual map editor, AI players, **980+ unit tests all green in CI**. Top contributor — **283/545 commits**. [Live demo](https://ilyes-jamoussi.github.io/cross-platform-multiplayer-game/)
+- **[MiniGPT](https://github.com/Ilyes-Jamoussi/minigpt-llm)** — GPT language model implemented and trained from scratch in PyTorch, served as a streaming API. [Live demo](https://minigpt-llm.streamlit.app)
 
-- **[AVR Robot](https://github.com/Ilyes-Jamoussi/AVR-Microcontroller-Robot)** — autonomous line-following robot in **bare-metal C++** on ATmega324PA (no Arduino, no HAL): register-level drivers for PWM motors, ADC IR ranging, I2C EEPROM and UART; self-localizes by matching recorded moves against route signatures and stops 10 cm from target posts.
+- **[Poly Arena](https://github.com/Ilyes-Jamoussi/cross-platform-multiplayer-game)** — real-time cross-platform multiplayer game built by a team of 6: one authoritative NestJS + Socket.IO server for web, mobile and desktop clients. [Live demo](https://ilyes-jamoussi.github.io/cross-platform-multiplayer-game/)
 
 ## Experience
 
-Research, industry, and teaching roles spanning quantum computing, cloud, and applied AI.
-
-**Calcul Québec** — Researcher, Hybrid Quantum Algorithms · Summer 2026 — current<br>
-Developing hybrid quantum-classical algorithms in Python on **MonarQ, a 24-qubit universal quantum computer**, with GPU/CPU high-performance computing clusters.
+**Calcul Québec** — Quantum Algorithms Researcher · Summer 2026<br>
+Sole-authored a paper submitted to Quantum ([arXiv:2608.11890](https://arxiv.org/abs/2608.11890)) proving a limit on the optimization of peaked quantum circuits.
 
 **AWS — Professional Services** — Cloud Consultant Intern · Summer 2025<br>
-Built an iOS/Android app replacing paper workflows for **100+ field technicians**, cutting reporting delays **from months to seconds**; architected the serverless AWS backend with offline-first sync (AppSync) and an **Amazon Bedrock (Claude 3.5 Sonnet)** documentation assistant.
+Delivered a field-service app end-to-end as sole engineer: an offline-first iOS & Android app on a serverless AWS backend, with an AI assistant on Amazon Bedrock that drafts service reports from technicians' notes.
 
 **Accenture** — Consultant, AI Strategy mandate (CCGP) · Winter 2025<br>
-Designed a **RAG-powered chatbot** for a 10,000+ document portal, cutting navigation time by **75% for 1,000+ users**.
+Designed a RAG-powered chatbot for a 10,000+ document portal, projected to cut navigation time by 75%.
 
-**Polytechnique Montréal** — Teaching Assistant (Data Structures & Algorithms) · Team Lead of the peer-tutoring program
+**Polytechnique Montréal** — Team Lead of the peer-tutoring program · Teaching Assistant (Data Structures & Algorithms)
 
 ## Stack
 
@@ -49,6 +47,8 @@ Designed a **RAG-powered chatbot** for a 10,000+ document portal, cutting naviga
       <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-24292f?style=flat-square&logo=pytorch&logoColor=white">
       <img alt="PennyLane" src="https://img.shields.io/badge/PennyLane-24292f?style=flat-square">
       <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-24292f?style=flat-square&logo=scikitlearn&logoColor=white">
+      <img alt="LightGBM" src="https://img.shields.io/badge/LightGBM-24292f?style=flat-square">
+      <img alt="Gymnasium" src="https://img.shields.io/badge/Gymnasium-24292f?style=flat-square">
       <img alt="Pandas" src="https://img.shields.io/badge/Pandas-24292f?style=flat-square&logo=pandas&logoColor=white">
       <img alt="NumPy" src="https://img.shields.io/badge/NumPy-24292f?style=flat-square&logo=numpy&logoColor=white">
       <img alt="SQL" src="https://img.shields.io/badge/SQL-24292f?style=flat-square">
